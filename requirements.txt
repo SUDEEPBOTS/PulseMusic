@@ -8,7 +8,7 @@ ffmpeg-python
 gitpython
 hachoir
 heroku3
-httpx==0.28.1
+httpx==0.29.0
 motor
 numpy
 pillow
